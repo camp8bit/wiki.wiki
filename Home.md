@@ -2,7 +2,8 @@
 
 Signed drivers for ch340:
 
-http://kiguino.moos.io/downloads/CH34x_Install.zip
+ * Original link: http://kiguino.moos.io/downloads/CH34x_Install.zip
+ * MacOS Sierra: http://blog.sengotta.net/wp-content/uploads/2015/11/CH34x_Install_V1.3.zip
 
 ## Power
 
